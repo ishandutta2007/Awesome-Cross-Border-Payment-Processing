@@ -59,75 +59,75 @@ The global cross-border payment processing market is valued at roughly **$222B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for orchestrating multi-PSP webhook normalization, failed-payment fallback routing, and automated FX rate alerts.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern enterprise BI and data visualization platform for analyzing cross-border authorization rates, interchange/FX fees, and chargeback ratios by country.
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite integrating Stripe, Adyen, Razorpay, Mollie, and SEPA/ISO 20022 batch payment files with automated multi-currency reconciliation.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source analytics and SQL dashboarding tool for monitoring global payment approval rates, settlement latencies, and FX margin performance.
 
-- **[Hyperswitch (by Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (by Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Fast, modular, open-source payment switch written in Rust offering a unified API to route cross-border transactions across 50+ global PSPs, smart retry cascading, and PCI vaulting.
 
-- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP supporting multi-currency invoicing, automated live exchange-rate fetching, FX gain/loss reconciliation, and international payment gateways.
 
-- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Open-source headless commerce engine featuring multi-region, multi-currency pricing, localized tax calculation, and extensible cross-border payment provider plugins.
 
-- **[Saleor](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   GraphQL-first open-source headless e-commerce platform with multi-channel, multi-currency checkout and localized payment gateway integrations.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical distributed financial accounting database engineered for ultra-high-throughput double-entry clearing and multi-currency settlement.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing API supporting multi-currency customer wallets, localized tax rules, and pluggable global payment processor connectors.
 
-- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+- **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   Self-hosted, zero-fee open-source payment processor enabling borderless Bitcoin and Lightning Network checkout with automated fiat-rate conversion and POS invoicing.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Plain-text, Git-versioned double-entry multi-currency accounting system with exact FX lot and cost-basis tracking.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Enterprise-grade open-source recurring billing and payments orchestration platform supporting multi-currency catalogs, plugin connectors for global PSPs, and payment retries.
 
-- **[XRPL (XRP Ledger — rippled)](https://github.com/XRPLF/rippled)** [![GitHub stars](https://img.shields.io/github/stars/XRPLF/rippled?style=social&color=white)](https://github.com/XRPLF/rippled/stargazers)  
+- **[XRPL (XRP Ledger — rippled)](https://github.com/XRPLF/rippled)** [![GitHub_Stars](https://img.shields.io/github/stars/XRPLF/rippled?style=social&color=white)](https://github.com/XRPLF/rippled/stargazers)  
   Open-source decentralized ledger featuring built-in on-ledger decentralized exchange (DEX) pathfinding for automated cross-currency liquidity and settlement.
 
-- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Fast, portable plain-text accounting tool for tracking multi-currency balances, FX conversions, and cross-border cash flows.
 
-- **[Stellar Core](https://github.com/stellar/stellar-core)** [![GitHub stars](https://img.shields.io/github/stars/stellar/stellar-core?style=social&color=white)](https://github.com/stellar/stellar-core/stargazers)  
+- **[Stellar Core](https://github.com/stellar/stellar-core)** [![GitHub_Stars](https://img.shields.io/github/stars/stellar/stellar-core?style=social&color=white)](https://github.com/stellar/stellar-core/stargazers)  
   Open-source decentralized cross-border payment network and fiat-anchor reference architecture designed for low-cost international remittances and stablecoin settlement.
 
-- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Mature open-source core banking and financial ledger platform supporting multi-currency accounts, foreign exchange rates, international remittance workflows, and API banking.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Open-source programmable financial ledger built for modeling multi-currency clearing accounts, FX conversion spreads, escrow holds, and complex marketplace split payouts.
 
-- **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Open-source financial ledger for fintechs enabling double-entry bookkeeping, multi-currency wallets, escrow, and cross-border reconciliation.
 
-- **[Moov ACH & Clearing Libraries](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH & Clearing Libraries](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Open-source financial infrastructure libraries (`moov-io/ach`, `moov-io/wire`, `moov-io/iso8583`) for parsing, validating, and generating interbank clearing messages.
 
-- **[Interledger / Rafiki](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+- **[Interledger / Rafiki](https://github.com/interledger/rafiki)** [![GitHub_Stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
   Open-source implementation of the Interledger Protocol (ILP) enabling seamless, packetized cross-currency value transfer across heterogeneous payment networks and wallets.
 
-- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
   Open-source real-time interoperable payment switch engineered for instant, low-cost cross-border and domestic clearing across banks, mobile money operators, and PSPs.
 
-- **[OpenSanctions / yente](https://github.com/opensanctions/yente)** [![GitHub stars](https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white)](https://github.com/opensanctions/yente/stargazers)  
+- **[OpenSanctions / yente](https://github.com/opensanctions/yente)** [![GitHub_Stars](https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white)](https://github.com/opensanctions/yente/stargazers)  
   Self-hosted real-time AML, PEP, and international sanctions screening API for cross-border payees and senders.
 
 **Frameworks for building custom systems**: Combine **Hyperswitch** (smart multi-PSP routing & PCI vault), **Formance Ledger / TigerBeetle / Blnk** (multi-currency clearing & FX sub-ledgers), **OpenSanctions yente** (AML/KYC screening), **Rafiki / ISO 20022** (interoperable settlement rails), and **Metabase / Superset** (global approval-rate analytics) for a sovereign Cross-Border Payment Processing stack.
@@ -154,3 +154,12 @@ Thank you for exploring **Awesome Cross-Border Payment Processing**! If you foun
 ## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cross-Border-Payment-Processing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cross-Border-Payment-Processing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cross-Border-Payment-Processing_growth.svg">
+  </picture>
+</a>
