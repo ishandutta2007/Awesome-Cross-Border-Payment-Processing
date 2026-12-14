@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global cross-border payment processing market is valued at roughly **$222B–$397B** in commercial revenue (2025–2026) within a ~$625B broader global cross-border revenue pool. The sector exhibits **macro-level concentration** at the core clearing layer (dominated by G-SIB correspondent banks, SWIFT, and Visa/Mastercard) paired with **high fragmentation** at the merchant-acquiring and fintech orchestration layer, where specialized providers compete on local payment methods, FX spreads, and vertical-specific workflows.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Global Payments](https://stripe.com)**  
-
-  Unified global payment infrastructure supporting 135+ currencies, Adaptive Acceptance, local payment methods, multi-currency settlement, and Stripe Connect marketplace payouts.
-
-
-
-- **[Adyen](https://adyen.com)**  
-
-  Single-platform enterprise payment processor, acquirer, and payout network featuring global local acquiring, RevenueAccelerate smart routing, and real-time risk management.
-
-
-
-- **[Airwallex](https://airwallex.com)**  
-
-  Global financial infrastructure and cross-border payment platform providing multi-currency borderless accounts, interbank FX rates, online checkout, and mass payouts.
-
-
-
-- **[Wise Platform](https://wise.com)**  
-
-  Embedded cross-border payments and FX infrastructure enabling banks, enterprises, and software platforms to send instant, low-cost international transfers via Wise's global network.
-
-
-
-- **[dLocal](https://dlocal.com)**  
-
-  Emerging-markets cross-border payment processor connecting global enterprise merchants to 900+ local payment methods across Latin America, Africa, Asia, and the Middle East.
-
-
-
-- **[Checkout.com](https://checkout.com)**  
-
-  High-performance global cloud payment processor offering direct local acquiring, intelligent acceptance optimization, multi-currency payouts, and real-time network tokens.
-
-
-
-- **[Rapyd](https://rapyd.net)**  
-
-  Global Fintech-as-a-Service API network uniting local bank transfers, e-wallets, cash collection networks, card acquiring, and cross-border disbursements across 100+ countries.
-
-
-
-- **[Payoneer](https://payoneer.com)**  
-
-  Cross-border B2B payment and marketplace settlement platform providing multi-currency receiving accounts, working capital, and global supplier/seller payouts.
-
-
-
-- **[Flywire](https://flywire.com)**  
-
-  High-value cross-border payment enablement and receivables software specialized in education, healthcare, B2B, and international travel settlement.
-
-
-
-- **[Nuvei](https://nuvei.com)**  
-
-  Modular global payment technology platform supporting 700+ alternative payment methods, 150 currencies, smart cascading, and instant cross-border payouts.
+| Platform | Description | Revenue / Valuation | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Global Payments](https://stripe.com)** | Unified global payment infrastructure supporting 135+ currencies, Adaptive Acceptance, local payment methods, multi-currency settlement, and Stripe Connect marketplace payouts. | **$159B** valuation (~$6.8B net revenue) | **2.9% + $0.30**/tx (US domestic) + **1.5%** intl card + **1.0%** FX conversion | **$0/mo** pay-as-you-go forever; unlimited sandbox/test mode; no monthly minimum |
+| **[Adyen](https://adyen.com)** | Single-platform enterprise payment processor, acquirer, and payout network featuring global local acquiring, RevenueAccelerate smart routing, and real-time risk management. | **~$29B–$30B** market cap (€2.36B FY25 net revenue) | **Interchange++** starting around Interchange + **~0.60% + $0.13**/tx | **$0/mo** test environment (sandbox) with unlimited API testing; live processing requires enterprise onboarding |
+| **[Wise Platform](https://wise.com)** | Embedded cross-border payments and FX infrastructure enabling banks, enterprises, and software platforms to send instant, low-cost international transfers via Wise's global network. | **~$14.5B–$15B** market cap (~$2.5B FY26 net revenue) | **$0/mo**; **0.2%–0.33%** FX conversion + ~$31 one-time local account setup | **$0/mo** forever to hold 40+ currencies and receive domestic ACH/wire payments |
+| **[Checkout.com](https://checkout.com)** | High-performance global cloud payment processor offering direct local acquiring, intelligent acceptance optimization, multi-currency payouts, and real-time network tokens. | **$12B** valuation ($750M annualized net revenue) | **Interchange++** starting around Interchange + **~0.95% + $0.20**/tx (enterprise) | **$0/mo** sandbox developer account with full API testing; no self-serve free live tier |
+| **[Airwallex](https://airwallex.com)** | Global financial infrastructure and cross-border payment platform providing multi-currency borderless accounts, interbank FX rates, online checkout, and mass payouts. | **$11B** valuation (~$1.3B–$1.4B annualized revenue) | **Explore $0/mo** (Grow from **$12/user/mo**); **0.4%–0.5%** major FX, **1.0%** minor FX | **Explore ($0/mo)** forever: multi-currency global accounts, virtual cards, and baseline user seats |
+| **[Nuvei](https://nuvei.com)** | Modular global payment technology platform supporting 700+ alternative payment methods, 150 currencies, smart cascading, and instant cross-border payouts. | **$6.3B** take-private valuation (~$1.2B+ annual revenue) | **2.9% + $0.30**/tx starting card rate (volume-tiered Interchange++ for enterprise) | **$0/mo** developer sandbox with test credentials; live account requires merchant underwriting |
+| **[Rapyd](https://rapyd.net)** | Global Fintech-as-a-Service API network uniting local bank transfers, e-wallets, cash collection networks, card acquiring, and cross-border disbursements across 100+ countries. | **$4.5B** valuation (~$1.1B guided revenue) | **2.9% + $0.30**/tx starting card rate; local bank/wallet payouts from **$0.50–$2.00**/tx | **$0/mo** Client Portal sandbox with unlimited API simulation; live production requires KYB approval |
+| **[dLocal](https://dlocal.com)** | Emerging-markets cross-border payment processor connecting global enterprise merchants to 900+ local payment methods across Latin America, Africa, Asia, and the Middle East. | **~$3.4B** market cap ($1.09B FY25 revenue) | **~2.5%–4.5%**/tx take-rate depending on emerging market & local payment method | **$0/mo** sandbox API environment for integration testing; live processing requires enterprise contract |
+| **[Payoneer](https://payoneer.com)** | Cross-border B2B payment and marketplace settlement platform providing multi-currency receiving accounts, working capital, and global supplier/seller payouts. | **$2.75B** acquisition valuation (~$1.05B–$1.08B revenue) | **$29.95/yr** (if <$2,000/yr received); **0.5%–1.0%** FX/withdrawal, **~1%–3%** card/B2B | **$0/mo** forever when receiving ≥$2,000/yr; free receiving accounts in USD, EUR, GBP, JPY |
+| **[Flywire](https://flywire.com)** | High-value cross-border payment enablement and receivables software specialized in education, healthcare, B2B, and international travel settlement. | **~$1.5B–$2.0B** market cap ($623M FY25 revenue) | **1.5%–3.0%** FX/processing spread embedded per high-value vertical transaction | **$0/mo** payer portal access; institutional/merchant onboarding via custom demo & contract |
 
 
 
