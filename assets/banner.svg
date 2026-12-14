@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Awesome Cross-Border Payment Processing">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;150;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;190;240" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Payment Flow Lines (Background) -->
+  <g fill="none" stroke-width="2" opacity="0.35">
+    <path d="M 40 290 Q 320 220 600 280 T 1160 250" stroke="#38bdf8" stroke-dasharray="8 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 70 Q 380 120 640 60 T 1160 95" stroke="#34d399" stroke-dasharray="6 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="36" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g transform="translate(600, 155)" text-anchor="middle">
+    <text y="-22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Cross-Border Payment Processing
+    </text>
+    <rect x="-260" y="-2" width="520" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1" letter-spacing="0.3">
+      Multi-Currency Acquiring • Local Payment Methods • Payment Orchestration • FX &amp; Clearing Rails
+    </text>
+  </g>
+
+  <!-- Bottom Feature Pills (Static, non-overlapping) -->
+  <g transform="translate(600, 265)" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-310, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">150+ Currencies</text>
+    </g>
+    <g transform="translate(-105, 0)">
+      <rect x="-95" y="-16" width="190" height="32" rx="16" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Smart PSP Routing</text>
+    </g>
+    <g transform="translate(105, 0)">
+      <rect x="-95" y="-16" width="190" height="32" rx="16" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Real-Time FX &amp; Clearing</text>
+    </g>
+    <g transform="translate(310, 0)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Open-Source &amp; SaaS</text>
+    </g>
+  </g>
+</svg>
